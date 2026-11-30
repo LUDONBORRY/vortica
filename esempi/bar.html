@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Caffè Franco · Bar a Torino (sito di esempio)</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--crema:#F6EDE1;--caffe:#3B2418;--terra:#C2552F;--salvia:#7C8B6F;--carta:#FFFBF5}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--crema);color:var(--caffe);font:400 17px/1.6 'Work Sans',system-ui,sans-serif}
+img{display:block;max-width:100%}
+a{color:inherit}
+.esempio{position:sticky;top:0;z-index:20;display:flex;justify-content:center;gap:14px;flex-wrap:wrap;padding:8px 16px;background:#1C1A17;color:#FFF8EC;font:500 13px/1.4 system-ui,sans-serif;text-align:center}
+.esempio a{color:#EDB12F;font-weight:600}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+header{padding:20px 0}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{font:400 30px/1 'DM Serif Display',serif;text-decoration:none}
+.logo span{color:var(--terra);font-style:italic}
+nav{display:flex;gap:26px;font-weight:500;font-size:15px}
+nav a{text-decoration:none}
+nav a:hover{color:var(--terra)}
+.apertura{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;padding:30px 0 70px}
+.apertura small{display:inline-block;padding:5px 12px;border-radius:99px;background:var(--salvia);color:#fff;font-weight:600;font-size:13px;letter-spacing:.04em}
+h1{margin:18px 0 16px;font:400 clamp(46px,6.2vw,82px)/1 'DM Serif Display',serif;letter-spacing:-.01em}
+h1 em{color:var(--terra)}
+.apertura p{max-width:470px;font-size:18px;color:#5C4536}
+.pulsanti{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 24px;border-radius:99px;background:var(--caffe);color:var(--crema);text-decoration:none;font-weight:600}
+.btn.chiaro{background:transparent;color:var(--caffe);border:2px solid var(--caffe)}
+.foto-alta{position:relative;border-radius:220px 220px 18px 18px;overflow:hidden;aspect-ratio:4/5}
+.foto-alta img{width:100%;height:100%;object-fit:cover}
+.bollo{position:absolute;left:-28px;bottom:40px;width:118px;height:118px;border-radius:50%;background:var(--terra);color:var(--carta);display:grid;place-items:center;text-align:center;font:400 18px/1.1 'DM Serif Display',serif;transform:rotate(-8deg);box-shadow:0 10px 30px rgba(59,36,24,.25)}
+.apertura .foto-wrap{position:relative}
+section{padding:80px 0}
+h2{margin:0 0 10px;font:400 clamp(34px,4.4vw,52px)/1.05 'DM Serif Display',serif}
+.sopra{font-weight:600;color:var(--terra);letter-spacing:.14em;text-transform:uppercase;font-size:13px}
+.giornata{background:var(--carta)}
+.momenti{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:40px}
+.momento{background:var(--crema);border-radius:18px;overflow:hidden}
+.momento img{aspect-ratio:4/3;width:100%;object-fit:cover}
+.momento div{padding:20px 22px 24px}
+.momento b{display:block;font:400 26px/1.1 'DM Serif Display',serif}
+.momento time{display:block;margin:4px 0 8px;font-weight:600;color:var(--salvia);font-size:14px}
+.momento p{margin:0;color:#5C4536;font-size:15.5px}
+.lavagna{background:var(--caffe);color:var(--crema)}
+.lavagna .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:start}
+.lavagna h2 em{color:#E9A27E}
+.lavagna p.nota{color:#CBB6A6;font-size:15px}
+.listino{display:grid;grid-template-columns:1fr 1fr;gap:36px 44px}
+.listino h3{margin:0 0 12px;font:400 italic 24px 'DM Serif Display',serif;color:#E9A27E}
+.listino ul{list-style:none;margin:0;padding:0}
+.listino li{display:flex;gap:10px;align-items:baseline;padding:7px 0;font-size:16px}
+.listino li span{flex:1;border-bottom:1px dotted rgba(246,237,225,.35);transform:translateY(-4px)}
+.listino li b{font-weight:600}
+.galleria{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:260px 260px;gap:16px;margin-top:36px}
+.galleria img{width:100%;height:100%;object-fit:cover;border-radius:16px}
+.galleria img:first-child{grid-row:span 2}
+.trovarci .wrap{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.orari{width:100%;border-collapse:collapse;margin-top:18px;font-size:16px}
+.orari td{padding:9px 0;border-bottom:1px solid rgba(59,36,24,.12)}
+.orari td:last-child{text-align:right;font-weight:600}
+.mappa{position:relative;aspect-ratio:4/3;border-radius:18px;overflow:hidden;background:#E9DECF}
+.mappa svg{width:100%;height:100%}
+footer{padding:34px 0 90px;background:var(--caffe);color:#CBB6A6;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.barra-tel{display:none}
+@media (max-width:860px){
+  nav{display:none}
+  .apertura,.lavagna .wrap,.trovarci .wrap{grid-template-columns:1fr;gap:34px}
+  .apertura{padding-top:10px}
+  .foto-alta{aspect-ratio:1/1;border-radius:160px 160px 16px 16px}
+  .bollo{left:auto;right:12px;bottom:-24px;width:96px;height:96px;font-size:15px}
+  .momenti{grid-template-columns:1fr}
+  .listino{grid-template-columns:1fr;gap:26px}
+  .galleria{grid-template-columns:1fr 1fr;grid-template-rows:200px 140px}
+  .galleria img:first-child{grid-column:span 2;grid-row:auto}
+  section{padding:60px 0}
+  .barra-tel{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:10;gap:10px}
+  .barra-tel a{flex:1;justify-content:center}
+}
+</style>
+</head>
+<body>
+<div class="esempio">Sito di esempio creato da Vortica: attività, indirizzo e prezzi sono inventati. <a href="../index.html#sito" onclick="if(document.referrer.indexOf(location.host)>-1&&history.length>1){history.back();return false}">← Torna a Vortica</a></div>
+<header><div class="wrap">
+  <a class="logo" href="#">Caffè <span>Franco</span></a>
+  <nav><a href="#giornata">La giornata</a><a href="#listino">Listino</a><a href="#trovarci">Dove siamo</a></nav>
+  <a class="btn" href="#trovarci">Chiamaci</a>
+</div></header>
+
+<main>
+<div class="wrap apertura">
+  <div>
+    <small>Dal 1987 in Borgo San Paolo</small>
+    <h1>Il caffè <em>come si deve</em>, dalla mattina all'aperitivo.</h1>
+    <p>Colazioni con le brioche sfornate da noi, pranzi veloci ma fatti bene e l'aperitivo al tavolino fuori. Ti aspettiamo.</p>
+    <div class="pulsanti"><a class="btn" href="#trovarci">Chiama</a><a class="btn chiaro" href="#trovarci">Scrivici su WhatsApp</a></div>
+  </div>
+  <div class="foto-wrap">
+    <div class="foto-alta"><img src="foto/bar-1.jpg" alt="La macchina del caffè al bancone"></div>
+    <div class="bollo">Brioche<br>sfornate<br>ogni mattina</div>
+  </div>
+</div>
+
+<section class="giornata" id="giornata"><div class="wrap">
+  <p class="sopra">La giornata da noi</p>
+  <h2>Tre buoni motivi per passare.</h2>
+  <div class="momenti">
+    <article class="momento"><img src="foto/bar-2.jpg" alt="Cappuccino e brioche"><div><b>Colazione</b><time>dalle 6:30 alle 11:00</time><p>Brioche vuote, alla crema e integrali, cappuccino con latte anche vegetale.</p></div></article>
+    <article class="momento"><img src="foto/bar-3.jpg" alt="Una tazzina di caffè"><div><b>Pranzo</b><time>dalle 12:00 alle 15:00</time><p>Toast, insalate e un piatto caldo diverso ogni giorno, scritto sulla lavagna.</p></div></article>
+    <article class="momento"><img src="foto/bar-4.jpg" alt="Il bancone con le bottiglie"><div><b>Aperitivo</b><time>dalle 18:00 alle 21:00</time><p>Spritz, vini del Piemonte e un tagliere da dividere, fuori sotto il portico.</p></div></article>
+  </div>
+</div></section>
+
+<section class="lavagna" id="listino"><div class="wrap">
+  <div>
+    <p class="sopra" style="color:#E9A27E">Il listino</p>
+    <h2>Quello che <em>ti serviamo</em>.</h2>
+    <p class="nota">Il piatto del giorno cambia ogni mattina: lo trovi sulla lavagna al bancone e nelle nostre storie su Instagram.</p>
+  </div>
+  <div class="listino">
+    <div><h3>Caffetteria</h3><ul>
+      <li>Caffè<span></span><b>1,20 €</b></li><li>Cappuccino<span></span><b>1,60 €</b></li>
+      <li>Marocchino<span></span><b>1,60 €</b></li><li>Bicerin<span></span><b>3,50 €</b></li></ul></div>
+    <div><h3>Dal forno</h3><ul>
+      <li>Brioche<span></span><b>1,30 €</b></li><li>Torta del giorno<span></span><b>3,00 €</b></li>
+      <li>Toast<span></span><b>4,00 €</b></li><li>Focaccia farcita<span></span><b>5,00 €</b></li></ul></div>
+    <div><h3>Pranzo</h3><ul>
+      <li>Insalatona<span></span><b>8,50 €</b></li><li>Piatto del giorno<span></span><b>9,00 €</b></li>
+      <li>Menu pranzo con acqua e caffè<span></span><b>12,00 €</b></li></ul></div>
+    <div><h3>Aperitivo</h3><ul>
+      <li>Spritz<span></span><b>6,00 €</b></li><li>Calice di vino<span></span><b>5,00 €</b></li>
+      <li>Tagliere per due<span></span><b>14,00 €</b></li></ul></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <p class="sopra">Il locale</p>
+  <h2>Vieni a trovarci.</h2>
+  <div class="galleria"><img src="foto/bar-5.jpg" alt="I tavolini fuori"><img src="foto/bar-3.jpg" alt="Una tazzina di caffè"><img src="foto/bar-2.jpg" alt="Cappuccino e brioche"></div>
+</div></section>
+
+<section class="trovarci" id="trovarci" style="background:var(--carta)"><div class="wrap">
+  <div>
+    <p class="sopra">Dove siamo</p>
+    <h2>Via dell'Esempio 12, Torino</h2>
+    <p>A due passi dalla fermata del tram. Tavolini fuori tutto l'anno.</p>
+    <table class="orari">
+      <tr><td>Lunedì – Venerdì</td><td>6:30 – 21:00</td></tr>
+      <tr><td>Sabato</td><td>7:30 – 21:00</td></tr>
+      <tr><td>Domenica</td><td>8:00 – 13:00</td></tr>
+    </table>
+    <div class="pulsanti"><a class="btn" href="#trovarci">Chiama 011 000 0000</a><a class="btn chiaro" href="#trovarci">WhatsApp</a></div>
+  </div>
+  <div class="mappa" aria-label="Mappa di esempio">
+    <svg viewBox="0 0 400 300" aria-hidden="true"><g stroke="#FFFBF5" stroke-width="14" fill="none" stroke-linecap="round"><path d="M-10 90 L410 60"/><path d="M-10 210 L410 240"/><path d="M120 -10 L150 310"/><path d="M290 -10 L260 310"/></g><g stroke="#FFFBF5" stroke-width="6" fill="none"><path d="M-10 150 L410 150"/><path d="M200 -10 L205 310"/></g><circle cx="205" cy="150" r="30" fill="#C2552F" opacity=".18"/><path d="M205 112c-13 0-22 9-22 21 0 17 22 37 22 37s22-20 22-37c0-12-9-21-22-21z" fill="#C2552F"/><circle cx="205" cy="133" r="7" fill="#FFFBF5"/></svg>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap"><span>Caffè Franco · Via dell'Esempio 12, Torino</span><span>Sito fatto da Vortica</span></div></footer>
+<div class="barra-tel"><a class="btn" href="#trovarci">Chiama</a><a class="btn chiaro" style="background:var(--crema)" href="#trovarci">WhatsApp</a></div>
+</body>
+</html>

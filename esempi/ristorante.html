@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trattoria Il Glicine · Torino (sito di esempio)</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--verde:#1F3A2E;--verde-scuro:#152A20;--oro:#C9A45C;--panna:#F7F1E6;--testo:#2A2622}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--panna);color:var(--testo);font:400 17px/1.7 'Lora',Georgia,serif}
+img{display:block;max-width:100%}
+a{color:inherit}
+.esempio{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;padding:8px 16px;background:#1C1A17;color:#FFF8EC;font:500 13px/1.4 system-ui,sans-serif;text-align:center}
+.esempio a{color:#EDB12F;font-weight:600}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+.eroe{position:relative;min-height:min(90vh,780px);display:flex;flex-direction:column;color:var(--panna);background:var(--verde-scuro)}
+.eroe > img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.45}
+header{position:relative;padding:24px 0}
+header .wrap{display:flex;justify-content:space-between;align-items:center}
+.logo{text-align:center;text-decoration:none}
+.logo small{display:block;font:500 11px/1 system-ui,sans-serif;letter-spacing:.42em;text-transform:uppercase;color:var(--oro)}
+.logo b{font:500 italic 30px/1.2 'Playfair Display',serif}
+header nav{display:flex;gap:28px;font-size:15px}
+header nav a{text-decoration:none}
+.tavolo{padding:11px 22px;border:1px solid var(--oro);color:var(--oro);text-decoration:none;font:500 14px system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.eroe .centro{position:relative;flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:40px 24px 80px}
+.ornamento{color:var(--oro);letter-spacing:.6em;font-size:14px}
+h1{margin:14px 0;font:500 clamp(48px,7vw,92px)/1.02 'Playfair Display',serif}
+h1 em{color:var(--oro)}
+.eroe p{max-width:560px;font-size:19px;opacity:.92}
+.pieno{display:inline-block;margin-top:22px;padding:15px 30px;background:var(--oro);color:var(--verde-scuro);text-decoration:none;font:600 14px system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase}
+section{padding:96px 0}
+h2{margin:6px 0 0;font:500 clamp(36px,4.4vw,54px)/1.1 'Playfair Display',serif;text-align:center}
+.sopra{display:block;text-align:center;color:#8A6D35;font:500 12px system-ui,sans-serif;letter-spacing:.38em;text-transform:uppercase}
+.storia .wrap{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.storia h2,.storia .sopra{text-align:left}
+.storia .foto{position:relative}
+.storia .foto img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.storia .foto img + img{position:absolute;right:-30px;bottom:-40px;width:46%;aspect-ratio:1;border:8px solid var(--panna)}
+.firma{margin-top:20px;font:italic 500 22px 'Playfair Display',serif;color:#8A6D35}
+.menu{background:var(--verde);color:var(--panna)}
+.menu .sopra{color:var(--oro)}
+.portate{display:grid;grid-template-columns:1fr 1fr;gap:50px 70px;margin-top:56px}
+.portata h3{margin:0 0 16px;padding-bottom:10px;border-bottom:1px solid rgba(201,164,92,.45);font:500 italic 26px 'Playfair Display',serif;color:var(--oro)}
+.piatto{display:grid;grid-template-columns:1fr auto;gap:0 20px;margin-bottom:16px}
+.piatto b{font-weight:500}
+.piatto span{font-family:system-ui,sans-serif;font-size:15px;color:var(--oro)}
+.piatto small{grid-column:1/-1;color:#C9C2B3;font-style:italic;font-size:15px}
+.menu .nota{margin:46px auto 0;text-align:center;max-width:600px;color:#C9C2B3;font-size:15px}
+.piatti{display:grid;grid-template-columns:repeat(3,1fr);gap:4px}
+.piatti img{width:100%;aspect-ratio:1;object-fit:cover}
+.prenota{background:var(--panna);text-align:center}
+.prenota .scheda{max-width:760px;margin:40px auto 0;padding:46px 34px;border:1px solid var(--oro);outline:1px solid var(--oro);outline-offset:6px}
+.prenota .righe{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin:26px 0 30px;text-align:center}
+.prenota .righe b{display:block;font:500 22px 'Playfair Display',serif}
+.prenota .righe small{color:#6E655A;font-size:15px}
+.prenota .pieno{background:var(--verde);color:var(--panna)}
+footer{padding:44px 0;background:var(--verde-scuro);color:#B9B2A3;font:400 14px system-ui,sans-serif;text-align:center}
+footer b{display:block;margin-bottom:6px;font:500 italic 22px 'Playfair Display',serif;color:var(--panna)}
+@media (max-width:860px){
+  header nav{display:none}
+  .logo b{font-size:24px}
+  .tavolo{padding:9px 14px;font-size:12px}
+  section{padding:66px 0}
+  .storia .wrap,.portate{grid-template-columns:1fr;gap:40px}
+  .storia .foto img + img{right:-8px;bottom:-24px}
+  .piatti{grid-template-columns:1fr 1fr}
+  .piatti img:last-child{display:none}
+  .prenota .righe{grid-template-columns:1fr;gap:16px}
+  .prenota .scheda{padding:34px 20px}
+}
+</style>
+</head>
+<body>
+<div class="esempio">Sito di esempio creato da Vortica: attività, indirizzo e prezzi sono inventati. <a href="../index.html#sito" onclick="if(document.referrer.indexOf(location.host)>-1&&history.length>1){history.back();return false}">← Torna a Vortica</a></div>
+<div class="eroe">
+  <img src="foto/ristorante-1.jpg" alt="">
+  <header><div class="wrap">
+    <nav><a href="#storia">La trattoria</a><a href="#menu">Il menu</a></nav>
+    <a class="logo" href="#"><small>Trattoria</small><b>Il Glicine</b></a>
+    <a class="tavolo" href="#prenota">Prenota</a>
+  </div></header>
+  <div class="centro">
+    <span class="ornamento">✦ ✦ ✦</span>
+    <h1>Cucina di casa,<br><em>tavola apparecchiata.</em></h1>
+    <p>Pasta tirata a mano, i piatti della tradizione piemontese e un pergolato per le sere d'estate.</p>
+    <a class="pieno" href="#prenota">Prenota un tavolo</a>
+  </div>
+</div>
+
+<main>
+<section class="storia" id="storia"><div class="wrap">
+  <div>
+    <span class="sopra">La trattoria</span>
+    <h2>Si mangia come a casa della nonna.</h2>
+    <p>Il menu segue le stagioni e il mercato del mattino. La pasta la tiriamo a mano ogni giorno, i dolci li facciamo noi e i vini vengono da piccole cantine delle Langhe e del Roero.</p>
+    <p>D'estate si cena fuori, sotto il glicine che dà il nome al locale.</p>
+    <p class="firma">— La cucina del Glicine</p>
+  </div>
+  <div class="foto"><img src="foto/ristorante-2.jpg" alt="Un piatto di pasta e un calice di vino"><img src="foto/ristorante-5.jpg" alt="Un piatto di pesce"></div>
+</div></section>
+
+<section class="menu" id="menu"><div class="wrap">
+  <span class="sopra">Il menu</span>
+  <h2>Dalla cucina</h2>
+  <div class="portate">
+    <div class="portata"><h3>Antipasti</h3>
+      <div class="piatto"><b>Vitello tonnato</b><span>12 €</span><small>Con la salsa di una volta</small></div>
+      <div class="piatto"><b>Peperoni con bagna cauda</b><span>10 €</span><small>Peperoni arrostiti, acciughe e aglio dolce</small></div>
+      <div class="piatto"><b>Tagliere di salumi e formaggi</b><span>14 €</span><small>Da piccoli produttori piemontesi</small></div></div>
+    <div class="portata"><h3>Primi</h3>
+      <div class="piatto"><b>Tajarin al burro e salvia</b><span>13 €</span><small>Pasta all'uovo tirata a mano</small></div>
+      <div class="piatto"><b>Agnolotti del plin</b><span>14 €</span><small>Al sugo d'arrosto</small></div>
+      <div class="piatto"><b>Spaghetti alle vongole</b><span>15 €</span><small>Solo il venerdì</small></div></div>
+    <div class="portata"><h3>Secondi</h3>
+      <div class="piatto"><b>Brasato al Barolo</b><span>19 €</span><small>Con purè di patate</small></div>
+      <div class="piatto"><b>Coniglio alle erbe</b><span>17 €</span><small>Cotto lentamente al forno</small></div>
+      <div class="piatto"><b>Piatto vegetariano del giorno</b><span>14 €</span><small>Chiedi al personale</small></div></div>
+    <div class="portata"><h3>Dolci</h3>
+      <div class="piatto"><b>Bonet</b><span>6 €</span><small>Cacao, amaretti e caramello</small></div>
+      <div class="piatto"><b>Panna cotta</b><span>6 €</span><small>Con frutti di bosco</small></div>
+      <div class="piatto"><b>Torta di nocciole</b><span>6 €</span><small>Con zabaione</small></div></div>
+  </div>
+  <p class="nota">Il menu cambia con le stagioni. Per allergie e intolleranze chiedi pure al personale: siamo felici di aiutarti.</p>
+</div></section>
+
+<div class="piatti"><img src="foto/ristorante-4.jpg" alt="Pasta con gamberi e vongole"><img src="foto/ristorante-3.jpg" alt="Pizza in teglia"><img src="foto/ristorante-1.jpg" alt="Una tavola apparecchiata"></div>
+
+<section class="prenota" id="prenota"><div class="wrap">
+  <span class="sopra">Prenotazioni</span>
+  <h2>Ti teniamo un tavolo.</h2>
+  <div class="scheda">
+    <p>Chiamaci o scrivici su WhatsApp: per i gruppi oltre le 8 persone meglio qualche giorno prima.</p>
+    <div class="righe">
+      <div><b>Pranzo</b><small>Mar – Dom, 12:30 – 14:30</small></div>
+      <div><b>Cena</b><small>Mar – Sab, 19:30 – 22:30</small></div>
+      <div><b>Chiuso</b><small>Lunedì e domenica sera</small></div>
+    </div>
+    <a class="pieno" href="#prenota">Chiama 011 000 0000</a>
+  </div>
+  <p style="margin-top:34px">Via dell'Esempio 4, Torino · parcheggio a 100 metri</p>
+</div></section>
+</main>
+
+<footer><b>Trattoria Il Glicine</b>Via dell'Esempio 4, Torino · Sito fatto da Vortica</footer>
+</body>
+</html>

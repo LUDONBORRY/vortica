@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FILO — Abbigliamento a Torino (sito di esempio)</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;900&family=Archivo+Narrow:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--inchiostro:#111;--fondo:#EFEDE8;--senape:#D9A41E;--grigio:#6E6B66}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--fondo);color:var(--inchiostro);font:400 16px/1.55 'Archivo',system-ui,sans-serif}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.esempio{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;padding:8px 16px;background:#1C1A17;color:#FFF8EC;font:500 13px/1.4 system-ui,sans-serif;text-align:center}
+.esempio a{color:#EDB12F;font-weight:600}
+.nastro{overflow:hidden;white-space:nowrap;background:var(--inchiostro);color:var(--fondo);font:700 13px/1 'Archivo Narrow',sans-serif;letter-spacing:.18em;text-transform:uppercase;padding:10px 0}
+.nastro div{display:inline-block;animation:scorri 28s linear infinite}
+.nastro span{margin:0 28px}
+@keyframes scorri{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.nastro div{animation:none}}
+header{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:18px 28px;border-bottom:1.5px solid var(--inchiostro)}
+header nav{display:flex;gap:22px;font:500 13px 'Archivo Narrow',sans-serif;letter-spacing:.14em;text-transform:uppercase}
+.logo{font:900 34px/1 'Archivo',sans-serif;letter-spacing:.32em;padding-left:.32em}
+header .destra{justify-self:end;font:500 13px 'Archivo Narrow',sans-serif;letter-spacing:.14em;text-transform:uppercase}
+.copertina{display:grid;grid-template-columns:1fr 1fr;min-height:min(86vh,760px);border-bottom:1.5px solid var(--inchiostro)}
+.copertina .testo{display:flex;flex-direction:column;justify-content:space-between;padding:40px 28px;border-right:1.5px solid var(--inchiostro)}
+.copertina small{font:700 13px 'Archivo Narrow',sans-serif;letter-spacing:.2em;text-transform:uppercase}
+h1{margin:0;font:900 clamp(64px,10vw,150px)/.86 'Archivo',sans-serif;letter-spacing:-.04em;text-transform:uppercase}
+h1 span{color:var(--senape)}
+.copertina p{max-width:380px;margin:0;font-size:17px}
+.freccia{display:inline-flex;align-items:center;gap:10px;margin-top:22px;padding:15px 26px;background:var(--inchiostro);color:var(--fondo);font:700 14px 'Archivo Narrow',sans-serif;letter-spacing:.16em;text-transform:uppercase}
+.copertina img{width:100%;height:100%;object-fit:cover}
+.titolo-riga{display:flex;justify-content:space-between;align-items:end;padding:56px 28px 24px}
+h2{margin:0;font:900 clamp(38px,5vw,64px)/.9 'Archivo',sans-serif;letter-spacing:-.03em;text-transform:uppercase}
+.titolo-riga a{font:700 13px 'Archivo Narrow',sans-serif;letter-spacing:.16em;text-transform:uppercase;border-bottom:2px solid}
+.arrivi{display:flex;gap:18px;overflow-x:auto;padding:0 28px 30px;scroll-snap-type:x mandatory;scrollbar-width:thin}
+.capo{flex:0 0 clamp(220px,24vw,300px);scroll-snap-align:start}
+.capo .img{position:relative;aspect-ratio:3/4;overflow:hidden;background:#DDD8CF}
+.capo img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.capo:hover img{transform:scale(1.04)}
+.capo .nuovo{position:absolute;top:12px;left:12px;padding:5px 9px;background:var(--senape);font:700 11px 'Archivo Narrow',sans-serif;letter-spacing:.14em;text-transform:uppercase}
+.capo p{display:flex;justify-content:space-between;margin:12px 0 0;font-weight:500}
+.capo small{display:block;color:var(--grigio)}
+.marchio{display:grid;grid-template-columns:1fr 1fr;border-top:1.5px solid var(--inchiostro);border-bottom:1.5px solid var(--inchiostro)}
+.marchio img{width:100%;height:100%;object-fit:cover;max-height:620px}
+.marchio div{padding:60px 28px;border-left:1.5px solid var(--inchiostro);display:flex;flex-direction:column;justify-content:center}
+.marchio p.grande{font:500 clamp(22px,2.4vw,30px)/1.3 'Archivo',sans-serif;margin:18px 0}
+.numeri{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:20px;border-top:1.5px solid var(--inchiostro)}
+.numeri span{padding:16px 0;font:700 13px 'Archivo Narrow',sans-serif;letter-spacing:.14em;text-transform:uppercase}
+.numeri b{display:block;font:900 30px 'Archivo',sans-serif;letter-spacing:-.02em;text-transform:none}
+.servizi{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1.5px solid var(--inchiostro)}
+.servizi div{padding:36px 28px;border-right:1.5px solid var(--inchiostro)}
+.servizi div:last-child{border-right:0}
+.servizi b{display:block;margin-bottom:8px;font:900 22px 'Archivo',sans-serif;text-transform:uppercase;letter-spacing:-.01em}
+.servizi p{margin:0;color:#3E3C39}
+.negozio{display:grid;grid-template-columns:1.2fr .8fr;gap:0;background:var(--inchiostro);color:var(--fondo)}
+.negozio div{padding:56px 28px}
+.negozio h2{color:var(--senape)}
+.negozio table{width:100%;max-width:460px;margin-top:22px;border-collapse:collapse}
+.negozio td{padding:10px 0;border-bottom:1px solid rgba(239,237,232,.2)}
+.negozio td:last-child{text-align:right}
+.negozio .freccia{background:var(--senape);color:var(--inchiostro)}
+.negozio img{width:100%;height:100%;object-fit:cover;filter:grayscale(.2)}
+footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;padding:26px 28px;font:500 12.5px 'Archivo Narrow',sans-serif;letter-spacing:.16em;text-transform:uppercase}
+@media (max-width:860px){
+  header{grid-template-columns:1fr auto;padding:14px 18px}
+  header nav{display:none}
+  .logo{font-size:26px}
+  .copertina,.marchio,.negozio{grid-template-columns:1fr}
+  .copertina .testo{border-right:0;border-bottom:1.5px solid var(--inchiostro);padding:30px 18px;gap:30px}
+  .copertina img{max-height:420px}
+  .titolo-riga{padding:40px 18px 18px}
+  .arrivi{padding:0 18px 24px}
+  .capo{flex-basis:72%}
+  .marchio div{border-left:0;border-top:1.5px solid var(--inchiostro);padding:40px 18px}
+  .servizi{grid-template-columns:1fr}
+  .servizi div{border-right:0;border-bottom:1.5px solid var(--inchiostro);padding:26px 18px}
+  .servizi div:last-child{border-bottom:0}
+  .negozio div{padding:40px 18px}
+  .negozio img{max-height:300px}
+  footer{padding:22px 18px}
+}
+</style>
+</head>
+<body>
+<div class="esempio">Sito di esempio creato da Vortica: attività, indirizzo e prezzi sono inventati. <a href="../index.html#sito" onclick="if(document.referrer.indexOf(location.host)>-1&&history.length>1){history.back();return false}">← Torna a Vortica</a></div>
+<div class="nastro" aria-hidden="true"><div><span>Nuova collezione autunno</span><span>✦</span><span>Prova in negozio</span><span>✦</span><span>Ti teniamo da parte i capi per 48 ore</span><span>✦</span><span>Nuova collezione autunno</span><span>✦</span><span>Prova in negozio</span><span>✦</span><span>Ti teniamo da parte i capi per 48 ore</span><span>✦</span></div></div>
+<header>
+  <nav><a href="#arrivi">Nuovi arrivi</a><a href="#noi">Chi siamo</a><a href="#negozio">Il negozio</a></nav>
+  <a class="logo" href="#">FILO</a>
+  <a class="destra" href="#negozio">Dove siamo →</a>
+</header>
+
+<main>
+<section class="copertina">
+  <div class="testo">
+    <small>Abbigliamento uomo e donna · Torino</small>
+    <div>
+      <h1>Vesti<br>la tua<br><span>città.</span></h1>
+      <p>Capi scelti uno a uno, da marchi italiani e piccoli laboratori. Vieni a provarli: ti aiutiamo a trovare la taglia giusta.</p>
+      <a class="freccia" href="#arrivi">Guarda i nuovi arrivi →</a>
+    </div>
+  </div>
+  <img src="foto/negozio-1.jpg" alt="L'interno del negozio">
+</section>
+
+<section id="arrivi">
+  <div class="titolo-riga"><h2>Nuovi<br>arrivi</h2><a href="#negozio">Tutti in negozio</a></div>
+  <div class="arrivi">
+    <article class="capo"><div class="img"><img src="foto/negozio-3.jpg" alt="Abito a fiori"><span class="nuovo">Nuovo</span></div><p><span>Abito a fiori<small>Viscosa, taglie 40–48</small></span><b>79 €</b></p></article>
+    <article class="capo"><div class="img"><img src="foto/negozio-2.jpg" alt="Capi in toni neutri"></div><p><span>Camicia in lino<small>Tre colori</small></span><b>59 €</b></p></article>
+    <article class="capo"><div class="img"><img src="foto/negozio-8.jpg" alt="Giacca di jeans"></div><p><span>Giacca di jeans<small>Uomo e donna</small></span><b>95 €</b></p></article>
+    <article class="capo"><div class="img"><img src="foto/negozio-4.jpg" alt="Maglioni piegati"><span class="nuovo">Nuovo</span></div><p><span>Maglione in lana<small>Lavorato in Piemonte</small></span><b>89 €</b></p></article>
+    <article class="capo"><div class="img"><img src="foto/negozio-6.jpg" alt="Un trench beige"></div><p><span>Trench<small>Cotone, taglie S–XL</small></span><b>149 €</b></p></article>
+  </div>
+</section>
+
+<section class="marchio" id="noi">
+  <img src="foto/negozio-5.jpg" alt="Una cliente tra gli appendiabiti">
+  <div>
+    <h2>Pochi capi,<br>scelti bene.</h2>
+    <p class="grande">Niente scaffali infiniti: ogni stagione portiamo in negozio quello che indosseremmo noi.</p>
+    <p>Lavoriamo con marchi italiani e qualche laboratorio piemontese. Se un capo non ti sta perfetto, lo sistemiamo con la nostra sarta.</p>
+    <div class="numeri"><span><b>Prove</b>senza fretta</span><span><b>Orli</b>fatti dalla sarta</span><span><b>48 ore</b>capi da parte</span></div>
+  </div>
+</section>
+
+<section class="servizi">
+  <div><b>Ti teniamo da parte</b><p>Hai visto un capo su Instagram? Scrivici e te lo teniamo per 48 ore.</p></div>
+  <div><b>Piccole modifiche</b><p>Orli e ritocchi fatti dalla nostra sarta, di solito in pochi giorni.</p></div>
+  <div><b>Buono regalo</b><p>Dell'importo che vuoi, in una busta pronta da regalare.</p></div>
+</section>
+
+<section class="negozio" id="negozio">
+  <div>
+    <h2>Il negozio</h2>
+    <p>Via dell'Esempio 31, Torino · 011 000 0000</p>
+    <table>
+      <tr><td>Lunedì</td><td>15:30 – 19:30</td></tr>
+      <tr><td>Martedì – Sabato</td><td>10:00 – 13:00 · 15:30 – 19:30</td></tr>
+      <tr><td>Domenica</td><td>Chiuso</td></tr>
+    </table>
+    <a class="freccia" href="#negozio">Scrivici su WhatsApp →</a>
+  </div>
+  <img src="foto/negozio-7.jpg" alt="La vetrina del negozio">
+</section>
+</main>
+
+<footer><span>FILO · Abbigliamento · Torino</span><span>Sito fatto da Vortica</span></footer>
+</body>
+</html>
